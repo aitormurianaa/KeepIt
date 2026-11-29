@@ -1,5 +1,18 @@
-KEEPIT v20 FINAL CONSOLIDADA
-Un solo paquete. No necesita parches v16/v17.
-Incluye saldos verificados Revolut/Trade Republic, total, pendientes como gasto, sustitucion pendiente->completado, revertidos, duplicados, objetivos, presupuestos, listas, cuentas y copias.
-Migra datos desde keepit-v13-data o keepit-v9-data a keepit-data.
-Sube TODOS los archivos al repositorio y haz Commit changes. Abre ?v=20 dos veces.
+KEEPIT v21 FINAL CORREGIDA
+
+MISMA BASE v20, restaurando lo que no debía eliminarse:
+- Listas dentro de Resumen, antes del gráfico.
+- Gráfico circular de gastos Mensual y Anual.
+- Total del periodo en el gráfico.
+- Presupuestos editables y personalizados.
+- Barras de progreso con alertas 80 % / 100 %.
+- Emojis por categoría.
+
+Mantiene las correcciones completas:
+- Saldos verificados Revolut y Trade Republic.
+- Dinero total actualizado tras cada extracto.
+- Importación aunque no haya movimientos nuevos.
+- Pendientes como gasto.
+- Pendiente sustituido por completado sin duplicar.
+- Revertidos como devolución.
+- Transferencias propias, objetivos, cuentas, copias y migración de datos.
