@@ -1,16 +1,5 @@
-KEEPIT v17 - REVISION DE IMPORTACIONES Y SALDOS
-
-Sube al repositorio KeepIt:
-1. sw.js (sustituye el anterior)
-2. balance-fix-v17.js (nuevo)
-
-Puedes borrar balance-fix-v16.js después, aunque no es obligatorio.
-Abre https://aitormurianaa.github.io/KeepIt/?v=17 y recarga dos veces.
-
-Comportamiento comprobado:
-- Cada extracto confirmado fija el saldo final verificado de su cuenta.
-- Revolut solo actualiza Revolut; Trade Republic solo actualiza Trade Republic.
-- Dinero total suma todas las cuentas verificadas.
-- Un gasto/ingreso/transferencia posterior se aplica desde el último saldo verificado.
-- Reimportar un extracto no altera la lógica del saldo aunque no haya movimientos nuevos.
-- No modifica objetivos, presupuestos, categorías ni listas.
+KEEPIT v20 FINAL CONSOLIDADA
+Un solo paquete. No necesita parches v16/v17.
+Incluye saldos verificados Revolut/Trade Republic, total, pendientes como gasto, sustitucion pendiente->completado, revertidos, duplicados, objetivos, presupuestos, listas, cuentas y copias.
+Migra datos desde keepit-v13-data o keepit-v9-data a keepit-data.
+Sube TODOS los archivos al repositorio y haz Commit changes. Abre ?v=20 dos veces.
