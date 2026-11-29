@@ -1,5 +1,9 @@
-KEEPIT v15
-- Listas deja de ser una pestaña independiente.
-- Gastos/Ingresos y filtros de mes/año quedan dentro de Resumen, antes del gráfico por categorías.
-- Eliminado el emoji delante de Reservado en Inicio.
-- Resto de funcionalidades idénticas a v14: saldos, objetivos, cuentas, importador Revolut/Trade Republic, presupuestos y gráfico mensual/anual.
+KEEPIT v16 - CORRECCION DE SALDOS
+
+Sube estos 2 archivos al repositorio KeepIt:
+- sw.js (sustituye el anterior)
+- balance-fix-v16.js (archivo nuevo)
+
+Después abre https://aitormurianaa.github.io/KeepIt/?v=16 dos veces o recarga dos veces.
+Vuelve a importar el extracto de Revolut. Al confirmar, el SALDO FINAL pasa a ser el saldo verificado de Revolut y Dinero total se recalcula.
+Los datos existentes, objetivos, movimientos y presupuestos no se borran.
